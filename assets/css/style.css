@@ -1952,3 +1952,15 @@ textarea.input-field {
   }
 
 }
+/*-----------------------------------*\
+  #SOCIETY TILE
+\*-----------------------------------*/
+
+.society-card {
+  max-width: 800px;
+  margin-inline: auto;
+  padding: 40px 20px;
+  border: 1px solid var(--gold-crayola);
+}
+
+.society-card .section-title { margin-block-end: 16px; }
